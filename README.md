@@ -12,6 +12,8 @@ A Flutter demo application showcasing an **adaptive split-view layout** that sea
 - **Mock Repository** — Simulated data layer for easy prototyping
 
 ## 🏗️ Architecture
+<img width="1280" height="714" alt="image" src="https://github.com/user-attachments/assets/beeaf8f3-fc3c-4414-8ef6-40ee4082ba00" />
+
 
 ```
 lib/
